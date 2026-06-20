@@ -44,6 +44,7 @@ export class EditTrip implements OnInit {
     if (tripCode) {
       this.tripDataService.getTripByCode(tripCode).subscribe({
         next: (trip: Trip) => {
+          if (trip.start)
           this.trip = trip;
           this.editForm.patchValue(trip);
         },
