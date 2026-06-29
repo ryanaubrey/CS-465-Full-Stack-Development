@@ -1,20 +1,21 @@
 # CS-465-Full-Stack-Development
 CS-465 Full Stack Development with MEAN
 
-# Architecture
-•	Compare and contrast the types of frontend development you used in your full stack project, including Express HTML, JavaScript, and the single-page application (SPA).
+# Overview
+This project is my end‑to‑end full stack build for Travlr Getaways, using the MEAN stack (MongoDB, Express, Angular, Node). The goal was to take a static travel website and turn it into a dynamic, data‑driven application with both a customer‑facing site and an admin SPA for managing trips. Throughout the course, I learned how each layer of the stack works together, how to structure a full stack app, and how to build something that feels like a real-world product.
 
-•	Why did the backend use a NoSQL MongoDB database?
+# Architecture
+In this project, I worked with three different frontend approaches, and each one played a different role in how the application came together. Starting with Express HTML, the site relied on server-rendered templates, which worked fine for basic pages but didn’t offer much flexibility or interactivity. Adding JavaScript on the client side made the site feel more responsive and allowed me to manipulate the DOM directly, but it still wasn’t a full application experience. The biggest shift happened when I built the Angular single-page application.
+ 
+Angular let me create reusable components, handle routing on the client side, and communicate with the backend through services. Instead of reloading entire pages, the SPA updates views instantly, making the admin interface feel like a real application. For the backend, MongoDB was the right choice because the data naturally fits a document structure. Trips and other objects are basically JSON documents, so using a NoSQL database kept everything consistent across the stack and avoided the complexity of designing a relational schema.
 
 # Functionality
-•	How is JSON different from Javascript and how does JSON tie together the frontend and backend development pieces?
+JSON played a huge role in tying the frontend and backend together. Even though JSON looks similar to JavaScript, it’s not the same thing, JavaScript is the programming language, while JSON is just a lightweight data format. JSON is perfect for sending data between the Angular SPA and the Express API, and MongoDB stores data in a JSON-like format as well, so everything stays aligned.
 
-•	Provide instances in the full stack process when you refactored code to improve functionality and efficiencies, and name the benefits that come from reusable user interface (UI) components.
+Throughout the project, I refactored several parts of the code to improve functionality and efficiency. Moving from static HTML to Handlebars templates reduced repetition, switching from JSON files to MongoDB made the data persistent and more realistic, and breaking Angular pages into components and services made the SPA cleaner and easier to maintain. Reusable UI components were a big benefit because they cut down on repeated code, made the interface more consistent, and made future updates much easier.
 
 # Testing
-•	Methods for request and retrieval necessitate various types of API testing of endpoints, in addition to the difficulties of testing with added layers of security. Explain your understanding of methods, endpoints, and security in a full stack application.
+Testing the API was essential to making sure the application worked correctly from end to end. I used different HTTP methods, GET, POST, PUT, and DELETE, to interact with the API and verify that each endpoint responded the way it should. Once authentication was added, testing became more challenging because protected routes required valid JWTs. This meant I had to make sure tokens were being generated, stored, and validated properly before accessing certain endpoints. Understanding how methods, endpoints, and security work together in a full stack application helped me see how real-world APIs handle data protection and user access. It also showed me how important it is to test both the functionality and the security layers to make sure the application behaves correctly under different conditions.
 
 # Reflection
-•	How has this course helped you in reaching your professional goals? What skills have you learned, developed, or mastered in this course to help you become a more marketable candidate in your career field?
-
-
+This course helped me grow a lot as a developer and pushed me closer to my professional goals. Building a full stack application gave me hands-on experience with the MEAN stack and helped me understand how each part of the system connects. I learned how to design and test RESTful APIs, work with MongoDB and Mongoose, build an Angular SPA, and refactor code to make it cleaner and more efficient. These skills make me a more competitive candidate because full stack developers are in high demand, and being able to talk through the architecture, functionality, and testing of a real project gives me practical experience I can bring into interviews and future roles. This course didn’t just teach me concepts, it helped me build confidence in my ability to create full stack applications on my own.
